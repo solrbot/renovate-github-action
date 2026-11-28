@@ -6,7 +6,8 @@ module.exports = {
   platform: 'github',
   forkProcessing: "disabled",
   repositories: [
-    'apache/solr'
+    'apache/solr',
+    'apache/solr-mcp'
   ],
   // Do independent upgrades for main and branch_9x. See renovate.json overlay file on branch_9x
   // TODO: This is not working as expected. See https://github.com/renovatebot/renovate/issues/7850
